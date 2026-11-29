@@ -3,6 +3,7 @@ import { cn } from "@/lib/utils";
 export const sections = [
   { id: "home", path: "/", label: "home" },
   { id: "work", path: "/work", label: "work" },
+  { id: "quests", path: "/quests", label: "quests" },
   { id: "recs", path: "/recs", label: "recs" },
   { id: "writing", path: "/writing", label: "writing" },
   { id: "thoughts", path: "/thoughts", label: "thoughts" },
@@ -19,13 +20,13 @@ export default function Nav({
 }) {
   return (
     <nav
-      className="flex items-center justify-center gap-2.5 text-[0.98rem] tracking-wide md:gap-3 md:text-[1.05rem]"
+      className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-[0.88rem] tracking-wide md:gap-3 md:text-[1.05rem]"
       aria-label="Primary"
     >
       {sections.map((section, index) => (
-        <span key={section.id} className="flex items-center gap-2.5 md:gap-3">
+        <span key={section.id} className="flex items-center gap-2 md:gap-3">
           {index > 0 && (
-            <span className="select-none text-[#34304d]/40" aria-hidden>
+            <span className="hidden select-none text-[#34304d]/40 md:inline" aria-hidden>
               |
             </span>
           )}

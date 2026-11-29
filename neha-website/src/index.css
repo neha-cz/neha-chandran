@@ -217,6 +217,55 @@
     50% { opacity: 0; }
   }
 
+  .quest-stamp {
+    --r: 4px;
+    --paper: #f4f1e2;
+    position: relative;
+    flex-shrink: 0;
+    width: 6.5rem;
+    padding: calc(2 * var(--r));
+    background:
+      radial-gradient(var(--r), #0000 98%, var(--paper)) round calc(-1.5 * var(--r)) calc(-1.5 * var(--r)) / calc(3 * var(--r)) calc(3 * var(--r)),
+      linear-gradient(var(--paper) 0 0) no-repeat 50% / calc(100% - 3 * var(--r)) calc(100% - 3 * var(--r));
+    filter: drop-shadow(0 6px 9px rgba(52, 40, 60, 0.25));
+    transform: rotate(var(--tilt, 0deg));
+    transition: transform 0.35s ease;
+  }
+
+  @media (min-width: 768px) {
+    .quest-stamp {
+      width: 7.25rem;
+    }
+  }
+
+  .quest:hover .quest-stamp {
+    transform: rotate(0deg) translateY(-3px) scale(1.04);
+  }
+
+  .quest-stamp-face {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+    aspect-ratio: 4 / 5;
+    outline: 1px solid rgba(255, 255, 255, 0.35);
+    outline-offset: -5px;
+    box-shadow: inset 0 0 22px rgba(10, 8, 30, 0.3);
+  }
+
+  .quest-postmark {
+    position: absolute;
+    top: 0.2rem;
+    right: -0.8rem;
+    width: 4rem;
+    color: #2a2640;
+    opacity: 0.5;
+    transform: rotate(-12deg);
+    pointer-events: none;
+  }
+
   .book {
     position: relative;
     perspective: 2200px;

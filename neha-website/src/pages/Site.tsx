@@ -3,6 +3,7 @@ import Nav, { sections, type SectionId } from "@/components/Nav";
 import PagePanel from "@/components/PagePanel";
 import { cn } from "@/lib/utils";
 import Home from "./Home";
+import Quests from "./Quests";
 import Recs from "./Recs";
 import Thoughts from "./Thoughts";
 import Work from "./Work";
@@ -11,6 +12,7 @@ import Writing from "./Writing";
 const content: Record<SectionId, ComponentType> = {
   home: Home,
   work: Work,
+  quests: Quests,
   recs: Recs,
   writing: Writing,
   thoughts: Thoughts,

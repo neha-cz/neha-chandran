@@ -21,6 +21,8 @@ import photonHardwareSetup from "@/assets/work/photon-hardware-setup.jpg";
 import photonCoincidences from "@/assets/work/photon-coincidences.jpg";
 import photonGroverCircuit from "@/assets/work/photon-grover-circuit.png";
 
+import heroSuperfluidHelium from "@/assets/work/hero-superfluid-helium.jpg";
+
 type Figure = { src: string; caption: string };
 
 type Project = {
@@ -119,6 +121,56 @@ const otherProjects = [
   { name: "RISQ", skill: "Jupyter", href: "https://github.com/neha-cz/RISQ" },
 ];
 
+const currentProject = {
+  title: "Helium-3 extraction with superfluid entropy filters",
+  description:
+    "Computationally modeling and simulating helium-3 extraction from superfluid helium-4 using entropy filters and the fountain effect. I'm researching engineering metrics like separation factor per stage, filter pore size, throughput, and energy per liter of helium-3 to compare how effective this process is versus standard distillation.",
+  hero: {
+    src: heroSuperfluidHelium,
+    alt: "Glowing liquid helium in a glass cryostat",
+    credit: "Alfred Leitner, public domain",
+    creditHref: "https://commons.wikimedia.org/wiki/File:Liquid_Helium.jpg",
+  },
+};
+
+function HeroFigure({ hero, className }: { hero: Project["hero"]; className?: string }) {
+  return (
+    <figure className={cn("md:self-center", className)}>
+      <div className="group relative overflow-hidden rounded-xl shadow-[0_18px_40px_-12px_rgba(52,40,60,0.45),0_0_36px_-8px_rgba(212,214,255,0.35)] ring-1 ring-[#34304d]/15">
+        <img
+          src={hero.src}
+          alt={hero.alt}
+          loading="lazy"
+          className="aspect-[4/3] w-full object-cover contrast-[1.05] saturate-[0.92] transition-transform duration-700 ease-out group-hover:scale-[1.04]"
+        />
+        <div
+          aria-hidden
+          className="pointer-events-none absolute inset-0 bg-[#8f93ff]/15 mix-blend-soft-light"
+        />
+        <div
+          aria-hidden
+          className="pointer-events-none absolute inset-0 shadow-[inset_0_0_70px_16px_rgba(14,12,40,0.55)]"
+        />
+        <div
+          aria-hidden
+          className="pointer-events-none absolute inset-0 bg-gradient-to-br from-white/15 via-transparent to-transparent"
+        />
+      </div>
+      <figcaption className="mt-1 text-right text-[0.66rem] text-[#34304d]/45">
+        Image:{" "}
+        <a
+          href={hero.creditHref}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="underline-offset-2 hover:text-[#34304d]/80 hover:underline"
+        >
+          {hero.credit}
+        </a>
+      </figcaption>
+    </figure>
+  );
+}
+
 function ProjectCard({ project, flipped }: { project: Project; flipped: boolean }) {
   return (
     <article className="border-t border-[#34304d]/20 pt-8 first:border-t-0 first:pt-0">
@@ -128,39 +180,7 @@ function ProjectCard({ project, flipped }: { project: Project; flipped: boolean 
           flipped ? "md:grid-cols-[3fr_2fr]" : "md:grid-cols-[2fr_3fr]"
         )}
       >
-        <figure className={cn("md:self-center", flipped && "md:order-2")}>
-          <div className="group relative overflow-hidden rounded-xl shadow-[0_18px_40px_-12px_rgba(52,40,60,0.45),0_0_36px_-8px_rgba(212,214,255,0.35)] ring-1 ring-[#34304d]/15">
-            <img
-              src={project.hero.src}
-              alt={project.hero.alt}
-              loading="lazy"
-              className="aspect-[4/3] w-full object-cover contrast-[1.05] saturate-[0.92] transition-transform duration-700 ease-out group-hover:scale-[1.04]"
-            />
-            <div
-              aria-hidden
-              className="pointer-events-none absolute inset-0 bg-[#8f93ff]/15 mix-blend-soft-light"
-            />
-            <div
-              aria-hidden
-              className="pointer-events-none absolute inset-0 shadow-[inset_0_0_70px_16px_rgba(14,12,40,0.55)]"
-            />
-            <div
-              aria-hidden
-              className="pointer-events-none absolute inset-0 bg-gradient-to-br from-white/15 via-transparent to-transparent"
-            />
-          </div>
-          <figcaption className="mt-1 text-right text-[0.66rem] text-[#34304d]/45">
-            Image:{" "}
-            <a
-              href={project.hero.creditHref}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline-offset-2 hover:text-[#34304d]/80 hover:underline"
-            >
-              {project.hero.credit}
-            </a>
-          </figcaption>
-        </figure>
+        <HeroFigure hero={project.hero} className={cn(flipped && "md:order-2")} />
 
         <div>
           <h2 className="text-[1.25rem] leading-tight md:text-[1.45rem]">{project.title}</h2>
@@ -247,6 +267,21 @@ export default function Work() {
               </li>
             ))}
           </ul>
+        </section>
+
+        <section className="mt-14 border-t border-[#34304d]/20 pt-8">
+          <h2 className="text-[1.25rem] leading-tight md:text-[1.45rem]">Currently working on</h2>
+          <div className="mt-5 grid grid-cols-1 gap-4 md:grid-cols-[2fr_3fr] md:gap-6">
+            <HeroFigure hero={currentProject.hero} />
+            <div className="md:self-center">
+              <h3 className="text-[1.1rem] leading-tight md:text-[1.25rem]">
+                {currentProject.title}
+              </h3>
+              <p className="mt-3 text-[0.94rem] leading-snug md:text-[1.04rem] md:leading-relaxed">
+                {currentProject.description}
+              </p>
+            </div>
+          </div>
         </section>
       </div>
     </>

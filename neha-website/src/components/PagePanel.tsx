@@ -94,7 +94,7 @@ export default function PagePanel({
           "bg-[linear-gradient(135deg,rgba(246,242,220,0.8),rgba(236,232,204,0.74)_55%,rgba(226,222,196,0.74))]",
           "shadow-[0_-8px_32px_rgba(0,0,0,0.2),inset_0_1px_0_rgba(255,255,255,0.55)]",
           "backdrop-blur-[40px]",
-          "px-6 pt-8 pb-5 md:px-12 md:pt-10 md:pb-6 lg:px-16"
+          "px-6 pt-14 pb-5 md:px-12 md:pt-10 md:pb-6 lg:px-16"
         )}
       >
         <div
