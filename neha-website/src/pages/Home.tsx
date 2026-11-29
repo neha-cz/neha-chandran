@@ -1,67 +1,56 @@
 import PagePanel from "@/components/PagePanel";
+import PageTitle from "@/components/PageTitle";
 
 const linkClass =
-  "cursor-pointer text-[#d4d6ff] transition-colors duration-200 hover:text-[#f4f5ff]";
+  "cursor-pointer text-[#34304d]/65 transition-colors duration-200 hover:text-[#6b3a5b]";
+
+const socials = [
+  { label: "linkedin", href: "https://www.linkedin.com/in/nehachandran18/" },
+  { label: "github", href: "https://github.com/neha-cz" },
+  { label: "substack", href: "https://nehacz.substack.com/" },
+  { label: "email", href: "mailto:nehachandran@uchicago.edu" },
+];
+
+const textClass = "text-[0.94rem] leading-snug md:text-[1.04rem] md:leading-relaxed";
+const headingClass = "mb-3 text-[1.2rem] font-normal tracking-wide md:text-[1.3rem]";
 
 export default function Home() {
   return (
-    <PagePanel hideScrollbar>
-      <div className="mt-6 text-left md:mt-8">
-        <h1 className="text-center text-[1.85rem] md:text-[2.45rem] leading-tight font-normal mb-2 md:mb-3">
-          Neha Chandran
-        </h1>
-        <div className="mb-4 flex flex-wrap items-center justify-center gap-x-3 gap-y-2 text-[0.94rem] leading-snug md:mb-5 md:gap-x-4 md:text-[1rem]">
-          <a
-            href="https://www.linkedin.com/in/nehachandran18/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className={linkClass}
-          >
-            linkedin
-          </a>
-          <span className="select-none text-[#d4d6ff]/50" aria-hidden>
-            |
-          </span>
-          <a
-            href="https://github.com/neha-cz"
-            target="_blank"
-            rel="noopener noreferrer"
-            className={linkClass}
-          >
-            github
-          </a>
-          <span className="select-none text-[#d4d6ff]/50" aria-hidden>
-            |
-          </span>
-          <a
-            href="https://nehacz.substack.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className={linkClass}
-          >
-            substack
-          </a>
-          <span className="select-none text-[#d4d6ff]/50" aria-hidden>
-            |
-          </span>
-          <a href="mailto:nehachandran@uchicago.edu" className={linkClass}>
-            email
-          </a>
-        </div>
-
-        <h2 className="text-[1.35rem] font-normal tracking-wide md:text-[1.5rem] mt-2 mb-1 md:mt-3">
-        Hi, I&apos;m Neha :)
-        </h2>
-        <p className="text-[0.94rem] leading-snug md:text-[1rem]">
-          I study computer science and cognitive science at the University of Chicago. I&apos;m guided by two core questions: why
-          humans behave the way they do and why the universe is structured the way it is. I believe
-          these questions are connected, and my work is driven by deciphering the patterns between
-          them. Recently, this has meant building math + physics models to better understand the human
-          experience.
-        </p>
-        <p className="mt-3 text-[0.94rem] leading-snug md:text-[1rem]">Interests:</p>
-        <div className="mt-0.5 flex items-start gap-4 md:gap-8">
-          <ul className="min-w-0 flex-1 list-disc ml-2.5 pl-5 md:ml-3.5 md:pl-6 space-y-0.5 text-[0.94rem] leading-snug md:text-[1rem]">
+    <PagePanel
+      hideScrollbar
+      header={<PageTitle>Hi, I&apos;m Neha Chandran :)</PageTitle>}
+    >
+      <div className="mt-2 grid grid-cols-1 gap-x-12 text-left md:mt-3 md:grid-cols-[minmax(0,1fr)_18rem]">
+        <section>
+        <h3 className={headingClass}>About me</h3>
+          <p className={textClass}>
+            Much of my life has been guided by two questions: why do humans behave the way they do,
+            and why is the universe structured the way it is? I believe these questions are
+            connected, and I&apos;m obsessed with deciphering the patterns between them. That desire
+            has fundamentally shaped the way I view the world. To understand the universe, I study
+            individual particles: how optical tweezers move cold atoms, how electrons tunnel through
+            Josephson junctions, how photons travel through fiber. To understand humans, I study
+            larger social structures: how consumerism masks authenticity, how bureaucracy warps
+            morality, how power tends to corrupt.
+          </p>
+          <p className={`mt-3 ${textClass}`}>
+            I see every experience in life as another piece of the puzzle in understanding these
+            questions, and I&apos;m driven by the desire to collect as many pieces as I can. I want
+            to be consumed by everything the world has to offer, fall in love with people and ideas,
+            make beautiful memories, chase strange ambitions, and never let myself settle. The more
+            I live, the closer I get to understanding the forces that shape our reality and our existence. 
+            In this way, I am fundamentally a maximalist: someone who thinks, feels, and
+            dreams intensely.
+          </p>
+          <p className={`mt-3 ${textClass}`}>
+            My life&apos;s mission is to turn my curiosities into concrete things that other people
+            can experience too. I study computer science and cognitive science at the University of
+            Chicago, and spend most of my time tinkering with ideas that push the boundaries of what's possible.
+          </p>
+        </section>
+        <section className="mt-5 md:mt-0 md:border-l md:border-[#34304d]/15 md:pl-9">
+          <h3 className={headingClass}>Interests</h3>
+          <ul className={`ml-2.5 list-disc space-y-0.5 pl-5 md:ml-0 md:pl-5 md:whitespace-nowrap ${textClass}`}>
             {[
               "Quantum software",
               "AI alignment/interpretability",
@@ -77,17 +66,26 @@ export default function Home() {
               <li key={item}>{item}</li>
             ))}
           </ul>
-          <figure className="mr-6 w-40 shrink-0 sm:mr-20 sm:w-60 md:mr-40 md:w-72">
-            <img
-              src="/navy_pier_web.jpg"
-              alt="Neha at the lakefront by Navy Pier at night"
-              className="h-auto w-full rounded-xl border border-[#d4d6ff]/25"
-            />
-            <figcaption className="mt-1.5 text-center text-[0.72rem] italic leading-snug text-[#d4d6ff]/70 md:text-[0.78rem]">
-              At Navy Pier, Chicago | Summer 2026
-            </figcaption>
-          </figure>
-        </div>
+        </section>
+      </div>
+
+      <div className="mt-auto flex justify-end gap-x-2.5 pt-6 text-[0.78rem] leading-none md:text-[0.82rem]">
+        {socials.map(({ label, href }, i) => (
+          <span key={label} className="flex items-center gap-x-2.5">
+            {i > 0 && (
+              <span className="select-none text-[#34304d]/35" aria-hidden>
+                |
+              </span>
+            )}
+            <a
+              href={href}
+              {...(href.startsWith("http") && { target: "_blank", rel: "noopener noreferrer" })}
+              className={linkClass}
+            >
+              {label}
+            </a>
+          </span>
+        ))}
       </div>
     </PagePanel>
   );

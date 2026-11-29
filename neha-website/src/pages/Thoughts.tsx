@@ -1,16 +1,17 @@
-import type { ReactNode } from "react";
+import { useLayoutEffect, useRef, type ReactNode } from "react";
 import PagePanel from "@/components/PagePanel";
+import PageTitle from "@/components/PageTitle";
 import { BlockMath, InlineMath } from "@/components/Math";
 import { P, Section, prose } from "@/components/Prose";
 import kaleidoDream from "@/assets/kaleido-dream-injection.png";
 
 const linkClass =
-  "cursor-pointer underline underline-offset-2 decoration-[#d4d6ff]/50 transition-colors duration-200 hover:text-[#f4f5ff] hover:decoration-[#f4f5ff]";
+  "cursor-pointer underline underline-offset-2 decoration-[#3a3550]/50 transition-colors duration-200 hover:text-[#6b3a5b] hover:decoration-[#6b3a5b]";
 
 function Sub({ title, children }: { title: ReactNode; children: ReactNode }) {
   return (
-    <div className="mt-5">
-      <h3 className="mb-1.5 text-[0.95rem] font-normal md:text-[1.02rem]">{title}</h3>
+    <div className="notebook-sub">
+      <h3 className="text-[1.04rem] font-normal md:text-[1.14rem]">{title}</h3>
       {children}
     </div>
   );
@@ -18,7 +19,7 @@ function Sub({ title, children }: { title: ReactNode; children: ReactNode }) {
 
 function Bullets({ children }: { children: ReactNode }) {
   return (
-    <ul className={`my-2 ml-2.5 list-disc space-y-2 pl-5 md:ml-3.5 md:pl-6 ${prose}`}>
+    <ul className={`ml-2.5 list-disc pl-5 md:ml-3.5 md:pl-6 ${prose}`}>
       {children}
     </ul>
   );
@@ -26,7 +27,7 @@ function Bullets({ children }: { children: ReactNode }) {
 
 function SubBullets({ children }: { children: ReactNode }) {
   return (
-    <ul className="mt-1.5 ml-2.5 list-[circle] space-y-1.5 pl-5 md:ml-3.5 md:pl-6">
+    <ul className="ml-2.5 list-[circle] pl-5 md:ml-3.5 md:pl-6">
       {children}
     </ul>
   );
@@ -42,11 +43,11 @@ function Figure({
   caption: ReactNode;
 }) {
   return (
-    <figure className="my-4">
+    <figure>
       <img
         src={src}
         alt={alt}
-        className="mx-auto block h-auto w-full max-w-xl rounded-md border border-[#d4d6ff]/25 bg-white object-contain"
+        className="mx-auto block h-auto w-full max-w-xl rounded-md border border-[#3a3550]/25 bg-white object-contain"
       />
       <figcaption className={`mt-2 text-center italic ${prose}`}>{caption}</figcaption>
     </figure>
@@ -61,11 +62,11 @@ function LatexTable({
   rows: { coef: string; label: ReactNode; quote?: string; emphasize?: boolean }[];
 }) {
   return (
-    <figure className="my-4">
+    <figure>
       <div className="overflow-x-auto">
         <table className="mx-auto w-full max-w-md border-collapse bg-transparent text-left text-[0.78rem] leading-snug md:text-[0.82rem]">
           <thead>
-            <tr className="border-t-2 border-b border-[#d4d6ff]/75">
+            <tr className="border-t-2 border-b border-[#3a3550]/75">
               <th className="py-1.5 pr-3 font-normal">Coefficient</th>
               <th className="py-1.5 font-normal">Output character</th>
             </tr>
@@ -76,21 +77,21 @@ function LatexTable({
                 key={row.coef}
                 className={
                   index === rows.length - 1
-                    ? "border-b-2 border-[#d4d6ff]/75"
-                    : "border-b border-[#d4d6ff]/20"
+                    ? "border-b-2 border-[#3a3550]/75"
+                    : "border-b border-[#3a3550]/20"
                 }
               >
                 <td
                   className={`whitespace-nowrap py-1.5 pr-3 align-top ${
-                    row.emphasize ? "text-[#f4f5ff]" : ""
+                    row.emphasize ? "text-[#6b3a5b]" : ""
                   }`}
                 >
                   {row.coef}
                 </td>
                 <td className="py-1.5 align-top">
-                  <div className={row.emphasize ? "text-[#f4f5ff]" : undefined}>{row.label}</div>
+                  <div className={row.emphasize ? "text-[#6b3a5b]" : undefined}>{row.label}</div>
                   {row.quote && (
-                    <div className="mt-0.5 italic text-[#d4d6ff]/75">“{row.quote}”</div>
+                    <div className="mt-0.5 italic text-[#3a3550]/75">“{row.quote}”</div>
                   )}
                 </td>
               </tr>
@@ -103,11 +104,58 @@ function LatexTable({
   );
 }
 
+const SNAP_SELECTOR = "p, li, h2, h3, figure, .math-block";
+
+function useSnapToRules() {
+  const ref = useRef<HTMLElement>(null);
+
+  useLayoutEffect(() => {
+    const root = ref.current;
+    if (!root) return;
+
+    const snap = () => {
+      const rule = parseFloat(getComputedStyle(root).lineHeight);
+      if (!rule) return;
+      const blocks = Array.from(root.querySelectorAll<HTMLElement>(SNAP_SELECTOR));
+      blocks.forEach((el) => (el.style.paddingBottom = ""));
+      // Children before parents, so a parent measures already-snapped children.
+      for (const el of blocks.reverse()) {
+        const height = el.getBoundingClientRect().height;
+        const over = height % rule;
+        if (over > 0.05 && rule - over > 0.05) {
+          const base = parseFloat(getComputedStyle(el).paddingBottom) || 0;
+          el.style.paddingBottom = `${base + rule - over}px`;
+        }
+      }
+    };
+
+    snap();
+    document.fonts?.ready.then(snap);
+    const images = Array.from(root.querySelectorAll("img"));
+    images.forEach((img) => img.addEventListener("load", snap));
+    let width = root.clientWidth;
+    const observer = new ResizeObserver(() => {
+      if (root.clientWidth !== width) {
+        width = root.clientWidth;
+        snap();
+      }
+    });
+    observer.observe(root);
+    return () => {
+      observer.disconnect();
+      images.forEach((img) => img.removeEventListener("load", snap));
+    };
+  }, []);
+
+  return ref;
+}
+
 export default function Thoughts() {
+  const notebookRef = useSnapToRules();
   return (
-    <PagePanel>
-      <article className="mt-6 pb-10 text-left md:mt-8">
-        <p className={`mb-2 italic ${prose}`}>
+    <PagePanel header={<PageTitle>Notebook</PageTitle>}>
+      <article ref={notebookRef} className="notebook mx-auto mt-2 w-full max-w-[56rem] text-left md:mt-3">
+        <p className={`italic ${prose}`}>
           Disclaimer: I do not study math/physics, I simply enjoy thinking about
           these concepts. Do not take anything here rigorously.
         </p>
@@ -848,7 +896,7 @@ export default function Thoughts() {
             that all of that beautifully wrecked messiness resolves itself into such a neat
             solution?
           </P>
-          <figure className="my-4">
+          <figure>
             <img
               src="/quantum-fluctuations.png"
               alt="Quantum Fluctuations by Martha W. Lewis, 2018, installed in a gallery"
@@ -1068,7 +1116,7 @@ export default function Thoughts() {
                 <li>
                   The economy establishes a commodity fetishism cycle to glamorize the exploitative
                   machinery core to the entire system of capitalism.
-                  <ul className="mt-1.5 ml-2.5 list-[square] space-y-1.5 pl-5 md:ml-3.5 md:pl-6">
+                  <ul className="ml-2.5 list-[square] pl-5 md:ml-3.5 md:pl-6">
                     <li>
                       Worker produces goods → goods sustain the spectacle → consumer buys to
                       maintain image → must labor again → cycle repeats.
@@ -1192,6 +1240,11 @@ export default function Thoughts() {
             <P>which is called the frequency comb.</P>
           </Sub>
         </Section>
+        <div className="notebook-tail" aria-hidden>
+          <p className={`italic text-[#3a3550]/85 ${prose}`}>
+            more soon<span className="notebook-cursor" />
+          </p>
+        </div>
       </article>
     </PagePanel>
   );

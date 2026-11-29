@@ -13,7 +13,7 @@ export function InlineMath({ math }: { math: string }) {
 
 export function BlockMath({ math, n }: { math: string; n?: number }) {
   return (
-    <div className="my-3 flex items-center gap-2">
+    <div className="math-block my-3 flex items-center gap-2">
       <div
         className="min-w-0 flex-1 overflow-x-auto text-center"
         dangerouslySetInnerHTML={{
@@ -24,7 +24,7 @@ export function BlockMath({ math, n }: { math: string; n?: number }) {
         }}
       />
       {n != null && (
-        <span className="shrink-0 text-[0.88rem] text-[#d4d6ff] md:text-[0.95rem]">
+        <span className="shrink-0 text-[0.94rem] md:text-[1.04rem]">
           ({n})
         </span>
       )}

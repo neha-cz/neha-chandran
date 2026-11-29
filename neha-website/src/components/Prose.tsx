@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 
-export const prose = "text-[0.88rem] leading-[1.55] md:text-[0.95rem]";
+export const prose = "text-[0.94rem] leading-[1.55] md:text-[1.04rem]";
 
 export function Section({ title, children }: { title: ReactNode; children: ReactNode }) {
   return (
