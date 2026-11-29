@@ -1,4 +1,3 @@
-import PagePanel from "@/components/PagePanel";
 import PageTitle from "@/components/PageTitle";
 import { cn } from "@/lib/utils";
 
@@ -212,8 +211,9 @@ function ProjectCard({ project, flipped }: { project: Project; flipped: boolean 
 
 export default function Work() {
   return (
-    <PagePanel header={<PageTitle>Technical Work</PageTitle>}>
-      <div className="mt-2 pb-10 text-left md:mt-3">
+    <>
+      <PageTitle as="h2">Technical Work</PageTitle>
+      <div className="mt-2 text-left md:mt-3">
         <div className="mt-4 space-y-10 md:mt-5">
           {projects.map((project, index) => (
             <ProjectCard key={project.title} project={project} flipped={index % 2 === 0} />
@@ -249,6 +249,6 @@ export default function Work() {
           </ul>
         </section>
       </div>
-    </PagePanel>
+    </>
   );
 }

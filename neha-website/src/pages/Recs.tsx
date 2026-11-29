@@ -1,4 +1,3 @@
-import PagePanel from "@/components/PagePanel";
 import PageTitle from "@/components/PageTitle";
 import Bookshelf, { type ShelfBook } from "@/components/Bookshelf";
 import FilmPosters, { type Film } from "@/components/FilmPosters";
@@ -38,8 +37,9 @@ const sectionClass = "mt-6 mb-3 text-[1.2rem] font-normal tracking-wide first:mt
 
 export default function Recs() {
   return (
-    <PagePanel header={<PageTitle>Recommendations</PageTitle>}>
-      <div className="mt-2 pb-10 text-left md:mt-3">
+    <>
+      <PageTitle as="h2">Recommendations</PageTitle>
+      <div className="mt-2 text-left md:mt-3">
         <h2 className={sectionClass}>Literature</h2>
         <Bookshelf books={books} />
         <p className="mt-3 text-center text-[0.78rem] italic text-[#34304d]/60 md:text-[0.82rem]">
@@ -49,6 +49,6 @@ export default function Recs() {
         <h2 className={sectionClass}>Film</h2>
         <FilmPosters films={films} />
       </div>
-    </PagePanel>
+    </>
   );
 }

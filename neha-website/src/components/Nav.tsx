@@ -1,44 +1,50 @@
-import { NavLink } from "react-router-dom";
 import { cn } from "@/lib/utils";
 
-const links = [
-  { to: "/", label: "home" },
-  { to: "/work", label: "work" },
-  { to: "/recs", label: "recs" },
-  { to: "/thoughts", label: "thoughts" },
-  { to: "/writing", label: "writing" },
+export const sections = [
+  { id: "home", path: "/", label: "home" },
+  { id: "work", path: "/work", label: "work" },
+  { id: "recs", path: "/recs", label: "recs" },
+  { id: "writing", path: "/writing", label: "writing" },
+  { id: "thoughts", path: "/thoughts", label: "thoughts" },
 ] as const;
 
-export default function Nav({ centered = false }: { centered?: boolean }) {
+export type SectionId = (typeof sections)[number]["id"];
+
+export default function Nav({
+  active,
+  onSelect,
+}: {
+  active: SectionId;
+  onSelect: (id: SectionId) => void;
+}) {
   return (
     <nav
-      className={cn(
-        "flex items-center gap-2.5 text-[0.98rem] tracking-wide md:gap-3 md:text-[1.05rem]",
-        centered ? "justify-center" : "justify-start"
-      )}
+      className="flex items-center justify-center gap-2.5 text-[0.98rem] tracking-wide md:gap-3 md:text-[1.05rem]"
       aria-label="Primary"
     >
-      {links.map((link, index) => (
-        <span key={link.to} className="flex items-center gap-2.5 md:gap-3">
+      {sections.map((section, index) => (
+        <span key={section.id} className="flex items-center gap-2.5 md:gap-3">
           {index > 0 && (
             <span className="select-none text-[#34304d]/40" aria-hidden>
               |
             </span>
           )}
-          <NavLink
-            to={link.to}
-            end={link.to === "/"}
-            className={({ isActive }) =>
-              cn(
-                "cursor-pointer transition-colors duration-200",
-                isActive
-                  ? "text-[#3e4276]"
-                  : "text-[#34304d]/60 hover:text-[#3e4276]"
-              )
-            }
+          <a
+            href={section.path}
+            aria-current={active === section.id ? "true" : undefined}
+            onClick={(event) => {
+              event.preventDefault();
+              onSelect(section.id);
+            }}
+            className={cn(
+              "cursor-pointer transition-colors duration-200",
+              active === section.id
+                ? "text-[#3e4276]"
+                : "text-[#34304d]/60 hover:text-[#3e4276]"
+            )}
           >
-            {link.label}
-          </NavLink>
+            {section.label}
+          </a>
         </span>
       ))}
     </nav>

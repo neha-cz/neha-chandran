@@ -1,5 +1,4 @@
 import { useLayoutEffect, useRef, type ReactNode } from "react";
-import PagePanel from "@/components/PagePanel";
 import PageTitle from "@/components/PageTitle";
 import { BlockMath, InlineMath } from "@/components/Math";
 import { P, Section, prose } from "@/components/Prose";
@@ -153,7 +152,8 @@ function useSnapToRules() {
 export default function Thoughts() {
   const notebookRef = useSnapToRules();
   return (
-    <PagePanel header={<PageTitle>Notebook</PageTitle>}>
+    <>
+      <PageTitle as="h2">Thoughts</PageTitle>
       <article ref={notebookRef} className="notebook mx-auto mt-2 w-full max-w-[56rem] text-left md:mt-3">
         <p className={`italic ${prose}`}>
           Disclaimer: I do not study math/physics, I simply enjoy thinking about
@@ -1246,6 +1246,6 @@ export default function Thoughts() {
           </p>
         </div>
       </article>
-    </PagePanel>
+    </>
   );
 }

@@ -1,5 +1,4 @@
 import { useRef, useState, type ReactNode } from "react";
-import PagePanel from "@/components/PagePanel";
 import PageTitle from "@/components/PageTitle";
 import { InlineMath } from "@/components/Math";
 import { P, SceneBreak, prose } from "@/components/Prose";
@@ -276,7 +275,7 @@ export default function Writing() {
   const bookRef = useRef<HTMLDivElement>(null);
 
   const scrollToTop = () =>
-    bookRef.current?.closest(".panel-scroll")?.scrollTo({ top: 0, behavior: "smooth" });
+    bookRef.current?.closest("[data-section]")?.scrollIntoView({ behavior: "smooth" });
 
   const openEssay = (index: number) => {
     if (turning) return;
@@ -299,8 +298,9 @@ export default function Writing() {
   const essay = open === null ? null : essays[open];
 
   return (
-    <PagePanel header={<PageTitle>Writing</PageTitle>} scrollable={essay !== null}>
-      <div ref={bookRef} className="book mt-4 px-1 pb-14 text-left md:mt-5">
+    <>
+      <PageTitle as="h2">Writing</PageTitle>
+      <div ref={bookRef} className="book mt-4 px-1 pb-4 text-left md:mt-5">
         {essay === null ? (
           <Contents onOpen={openEssay} />
         ) : (
@@ -338,6 +338,6 @@ export default function Writing() {
           </>
         )}
       </div>
-    </PagePanel>
+    </>
   );
 }

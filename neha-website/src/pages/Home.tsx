@@ -1,4 +1,3 @@
-import PagePanel from "@/components/PagePanel";
 import PageTitle from "@/components/PageTitle";
 
 const linkClass =
@@ -16,10 +15,8 @@ const headingClass = "mb-3 text-[1.2rem] font-normal tracking-wide md:text-[1.3r
 
 export default function Home() {
   return (
-    <PagePanel
-      hideScrollbar
-      header={<PageTitle>Hi, I&apos;m Neha :)</PageTitle>}
-    >
+    <>
+      <PageTitle>Hi, I&apos;m Neha :)</PageTitle>
       <div className="mt-2 grid grid-cols-1 gap-x-12 text-left md:mt-3 md:grid-cols-[minmax(0,1fr)_18rem]">
         <section>
         <h3 className={headingClass}>About me</h3>
@@ -69,7 +66,7 @@ export default function Home() {
         </section>
       </div>
 
-      <div className="mt-auto flex justify-end gap-x-2.5 pt-6 text-[0.78rem] leading-none md:text-[0.82rem]">
+      <div className="flex justify-end gap-x-2.5 pt-6 text-[0.78rem] leading-none md:text-[0.82rem]">
         {socials.map(({ label, href }, i) => (
           <span key={label} className="flex items-center gap-x-2.5">
             {i > 0 && (
@@ -87,6 +84,6 @@ export default function Home() {
           </span>
         ))}
       </div>
-    </PagePanel>
+    </>
   );
 }
