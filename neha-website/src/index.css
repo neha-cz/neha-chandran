@@ -109,7 +109,6 @@
     --rule: 1.5rem;
     --margin: 2.5rem;
     position: relative;
-    counter-reset: entry;
     --baseline-shift: 0.4rem;
     --title-shift: -0.15rem;
     line-height: var(--rule);
@@ -118,7 +117,7 @@
     color: #3a3550;
     background-image:
       radial-gradient(circle at 50% 50%, rgba(62, 66, 118, 0.9) 0 5.5px, rgba(58, 53, 80, 0.28) 6px 6.75px, transparent 7.25px),
-      linear-gradient(90deg, transparent calc(var(--margin) - 1px), rgba(160, 98, 118, 0.6) calc(var(--margin) - 1px), rgba(160, 98, 118, 0.6) var(--margin), transparent var(--margin)),
+      linear-gradient(90deg, transparent calc(var(--margin) - 1px), rgba(106, 106, 166, 0.6) calc(var(--margin) - 1px), rgba(106, 106, 166, 0.6) var(--margin), transparent var(--margin)),
       repeating-linear-gradient(180deg, transparent 0 calc(var(--rule) - 1px), rgba(58, 53, 80, 0.13) calc(var(--rule) - 1px) var(--rule));
     background-size: var(--margin) 4.5rem, 100% 100%, 100% var(--rule);
     background-position: 0 1.5rem, 0 0, 0 calc(0px - var(--baseline-shift));
@@ -181,25 +180,15 @@
   }
 
   .notebook > section {
-    margin-top: calc(var(--rule) * 2);
-  }
-
-  .notebook > section:first-of-type {
     margin-top: var(--rule);
   }
 
-  .notebook > section {
-    counter-increment: entry;
+  .notebook > section:first-of-type {
+    margin-top: 0;
   }
 
-  .notebook > section::before {
-    content: "no. " counter(entry, decimal-leading-zero);
-    display: block;
-    line-height: var(--rule);
-    font-size: 0.78rem;
-    font-style: italic;
-    letter-spacing: 0.18em;
-    color: rgba(160, 98, 118, 0.9);
+  .notebook > section:first-of-type > h2 {
+    padding-top: 0;
   }
 
   .notebook > section + section {
@@ -243,13 +232,13 @@
     color: #3a3550;
     background:
       linear-gradient(90deg, rgba(58, 53, 80, 0.18) 0, rgba(58, 53, 80, 0.05) 1.25rem, transparent 2.5rem),
-      radial-gradient(ellipse at 50% 15%, rgb(222, 218, 212) 0%, rgb(204, 200, 195) 100%);
+      radial-gradient(ellipse at 50% 15%, rgb(220, 220, 203) 0%, rgb(203, 204, 188) 100%);
     box-shadow:
-      1px 1px 0 rgb(182, 177, 172),
-      3px 3px 0 rgb(208, 204, 199),
-      4px 4px 0 rgb(178, 173, 168),
-      6px 6px 0 rgb(204, 200, 195),
-      7px 7px 0 rgb(174, 169, 164),
+      1px 1px 0 rgb(180, 181, 165),
+      3px 3px 0 rgb(208, 209, 193),
+      4px 4px 0 rgb(176, 177, 161),
+      6px 6px 0 rgb(203, 204, 188),
+      7px 7px 0 rgb(172, 173, 157),
       0 18px 40px rgba(52, 40, 60, 0.3);
   }
 
@@ -271,7 +260,7 @@
   }
 
   .book-contents-title {
-    font-size: 0.8rem;
+    font-size: 0.9rem;
     letter-spacing: 0.35em;
     text-transform: uppercase;
     color: rgba(58, 53, 80, 0.75);
@@ -285,7 +274,7 @@
     font-size: 0.85rem;
     font-style: normal;
     letter-spacing: 0;
-    color: rgba(160, 98, 118, 0.75);
+    color: rgba(106, 106, 166, 0.75);
   }
 
   .book-leader {
@@ -315,7 +304,7 @@
     font-style: normal;
     letter-spacing: 0.3em;
     text-transform: uppercase;
-    color: rgba(160, 98, 118, 0.9);
+    color: rgba(106, 106, 166, 0.9);
   }
 
   .book-essay > p {
@@ -336,7 +325,7 @@
     margin: 0.32rem 0.45rem 0 0;
     font-size: 3.4em;
     line-height: 0.75;
-    color: #a06276;
+    color: #6a6aa6;
   }
 
   .book-essay > blockquote {
@@ -349,7 +338,7 @@
     right: 1.5rem;
     width: 1.1rem;
     height: 3.75rem;
-    background: linear-gradient(90deg, #8f5266, #a86b7f 45%, #8f5266);
+    background: linear-gradient(90deg, #4f5490, #7276b4 45%, #4f5490);
     clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 80%, 0 100%);
     filter: drop-shadow(0 2px 2px rgba(10, 8, 30, 0.4));
     transition: height 0.3s ease;

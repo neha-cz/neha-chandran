@@ -214,12 +214,9 @@ export default function Work() {
   return (
     <PagePanel header={<PageTitle>Technical Work</PageTitle>}>
       <div className="mt-2 pb-10 text-left md:mt-3">
-        <p className="text-[0.94rem] leading-snug md:text-[1.04rem] md:leading-relaxed">
-          Portfolio highlights of my technical engineering work over the past couple of years.
-        </p>
-        <div className="mt-8 space-y-10">
+        <div className="mt-4 space-y-10 md:mt-5">
           {projects.map((project, index) => (
-            <ProjectCard key={project.title} project={project} flipped={index % 2 === 1} />
+            <ProjectCard key={project.title} project={project} flipped={index % 2 === 0} />
           ))}
         </div>
 
@@ -234,11 +231,11 @@ export default function Work() {
                   rel="noopener noreferrer"
                   className="group block border-b border-[#34304d]/20 py-3.5"
                 >
-                  <span className="block text-[1.05rem] leading-tight transition-colors duration-200 group-hover:text-[#6b3a5b] md:text-[1.12rem]">
+                  <span className="block text-[1.05rem] leading-tight transition-colors duration-200 group-hover:text-[#3e4276] md:text-[1.12rem]">
                     {item.name}
                     <span
                       aria-hidden
-                      className="ml-1.5 inline-block text-[0.8em] text-[#34304d]/40 transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[#6b3a5b]/80"
+                      className="ml-1.5 inline-block text-[0.8em] text-[#34304d]/40 transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[#3e4276]/80"
                     >
                       ↗
                     </span>

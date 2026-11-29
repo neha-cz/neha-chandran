@@ -6,7 +6,7 @@ import { P, Section, prose } from "@/components/Prose";
 import kaleidoDream from "@/assets/kaleido-dream-injection.png";
 
 const linkClass =
-  "cursor-pointer underline underline-offset-2 decoration-[#3a3550]/50 transition-colors duration-200 hover:text-[#6b3a5b] hover:decoration-[#6b3a5b]";
+  "cursor-pointer underline underline-offset-2 decoration-[#3a3550]/50 transition-colors duration-200 hover:text-[#3e4276] hover:decoration-[#3e4276]";
 
 function Sub({ title, children }: { title: ReactNode; children: ReactNode }) {
   return (
@@ -83,13 +83,13 @@ function LatexTable({
               >
                 <td
                   className={`whitespace-nowrap py-1.5 pr-3 align-top ${
-                    row.emphasize ? "text-[#6b3a5b]" : ""
+                    row.emphasize ? "text-[#3e4276]" : ""
                   }`}
                 >
                   {row.coef}
                 </td>
                 <td className="py-1.5 align-top">
-                  <div className={row.emphasize ? "text-[#6b3a5b]" : undefined}>{row.label}</div>
+                  <div className={row.emphasize ? "text-[#3e4276]" : undefined}>{row.label}</div>
                   {row.quote && (
                     <div className="mt-0.5 italic text-[#3a3550]/75">“{row.quote}”</div>
                   )}

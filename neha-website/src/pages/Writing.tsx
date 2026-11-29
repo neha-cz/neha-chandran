@@ -245,25 +245,25 @@ function Contents({
               className="group block w-full text-left transition-transform duration-300 hover:translate-x-1"
             >
               <span className="flex items-baseline gap-3">
-                <span className="w-7 shrink-0 text-[0.72rem] tracking-[0.2em] text-[#a06276]/85">
+                <span className="w-7 shrink-0 text-[0.8rem] tracking-[0.2em] text-[#6a6aa6]/85">
                   {numerals[i]}
                 </span>
-                <span className="text-[1.02rem] italic transition-colors duration-300 group-hover:text-[#6b3a5b] md:text-[1.1rem]">
+                <span className="text-[1.12rem] italic transition-colors duration-300 group-hover:text-[#3e4276] md:text-[1.24rem]">
                   {essay.title}
                 </span>
                 <span aria-hidden className="book-leader" />
-                <span aria-hidden className="text-[0.85rem] text-[#a06276]/70 transition-colors duration-300 group-hover:text-[#6b3a5b]">
+                <span aria-hidden className="text-[0.95rem] text-[#6a6aa6]/70 transition-colors duration-300 group-hover:text-[#3e4276]">
                   ❧
                 </span>
               </span>
-              <span className="mt-1 block pl-10 text-[0.8rem] italic leading-snug text-[#3a3550]/65 md:text-[0.85rem]">
+              <span className="mt-1 block pl-10 text-[0.88rem] italic leading-snug text-[#3a3550]/65 md:text-[0.96rem]">
                 {essay.opening}
               </span>
             </button>
           </li>
         ))}
       </ol>
-      <p className="mt-12 text-center text-[0.75rem] italic text-[#3a3550]/55">
+      <p className="mt-12 text-center text-[0.84rem] italic text-[#3a3550]/55">
         Choose a chapter to turn to it.
       </p>
     </div>
@@ -299,7 +299,7 @@ export default function Writing() {
   const essay = open === null ? null : essays[open];
 
   return (
-    <PagePanel header={<PageTitle>Writing</PageTitle>}>
+    <PagePanel header={<PageTitle>Writing</PageTitle>} scrollable={essay !== null}>
       <div ref={bookRef} className="book mt-4 px-1 pb-14 text-left md:mt-5">
         {essay === null ? (
           <Contents onOpen={openEssay} />
@@ -322,7 +322,7 @@ export default function Writing() {
               <button
                 type="button"
                 onClick={closeEssay}
-                className="mx-auto mt-10 block text-[0.78rem] italic tracking-wide text-[#3a3550]/65 transition-colors duration-300 hover:text-[#6b3a5b]"
+                className="mx-auto mt-10 block text-[0.78rem] italic tracking-wide text-[#3a3550]/65 transition-colors duration-300 hover:text-[#3e4276]"
               >
                 ← back to contents
               </button>

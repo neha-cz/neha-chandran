@@ -32,8 +32,8 @@ export default function Nav({ centered = false }: { centered?: boolean }) {
               cn(
                 "cursor-pointer transition-colors duration-200",
                 isActive
-                  ? "text-[#6b3a5b]"
-                  : "text-[#34304d]/60 hover:text-[#6b3a5b]"
+                  ? "text-[#3e4276]"
+                  : "text-[#34304d]/60 hover:text-[#3e4276]"
               )
             }
           >

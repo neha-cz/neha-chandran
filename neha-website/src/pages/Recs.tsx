@@ -34,17 +34,12 @@ const films: Film[] = [
   { title: "Dead Poets Society", director: "Peter Weir", year: "1989", motif: <MusicNoteIcon />, from: "#3d3f73", to: "#1c1b33", ink: "#e9e6ff" },
 ];
 
-const bodyClass = "text-[0.94rem] leading-snug md:text-[1.04rem] md:leading-relaxed";
-const sectionClass = "mt-6 mb-3 text-[1.2rem] font-normal tracking-wide md:text-[1.3rem]";
+const sectionClass = "mt-6 mb-3 text-[1.2rem] font-normal tracking-wide first:mt-2 md:text-[1.3rem]";
 
 export default function Recs() {
   return (
     <PagePanel header={<PageTitle>Recommendations</PageTitle>}>
       <div className="mt-2 pb-10 text-left md:mt-3">
-        <p className={bodyClass}>
-          Media that has meaningfully impacted the way I view the world.
-        </p>
-
         <h2 className={sectionClass}>Literature</h2>
         <Bookshelf books={books} />
         <p className="mt-3 text-center text-[0.78rem] italic text-[#34304d]/60 md:text-[0.82rem]">

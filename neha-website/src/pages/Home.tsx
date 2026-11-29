@@ -2,7 +2,7 @@ import PagePanel from "@/components/PagePanel";
 import PageTitle from "@/components/PageTitle";
 
 const linkClass =
-  "cursor-pointer text-[#34304d]/65 transition-colors duration-200 hover:text-[#6b3a5b]";
+  "cursor-pointer text-[#34304d]/65 transition-colors duration-200 hover:text-[#3e4276]";
 
 const socials = [
   { label: "linkedin", href: "https://www.linkedin.com/in/nehachandran18/" },
@@ -18,7 +18,7 @@ export default function Home() {
   return (
     <PagePanel
       hideScrollbar
-      header={<PageTitle>Hi, I&apos;m Neha Chandran :)</PageTitle>}
+      header={<PageTitle>Hi, I&apos;m Neha :)</PageTitle>}
     >
       <div className="mt-2 grid grid-cols-1 gap-x-12 text-left md:mt-3 md:grid-cols-[minmax(0,1fr)_18rem]">
         <section>
