@@ -50,13 +50,16 @@ export default function Home() {
           <ul className={`ml-2.5 list-disc space-y-0.5 pl-5 md:ml-0 md:pl-5 md:whitespace-nowrap ${textClass}`}>
             {[
               "Quantum software",
-              "AI alignment/interpretability",
+              "Quantum networking",
               "Optical engineering",
-              "Dissipative dynamics",
+              "Integrated photonics",
               "Startups/VCs",
+              "AI alignment/interpretability",
+              "Quantum mechanics",
+              "AMO physics",
+              "Dissipative dynamics",
               "Political theory",
               "Postmodernism",
-              "Quantum mechanics",
               "Consciousness",
               "Infinities",
             ].map((item) => (

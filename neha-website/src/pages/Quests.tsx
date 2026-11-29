@@ -61,13 +61,26 @@ const CoinIcon = () => (
   </svg>
 );
 
-const PizzaIcon = () => (
+const CapitolIcon = () => (
   <svg {...iconProps}>
-    <path d="M8 12Q24 4 40 12L24 42Z" />
-    <path d="M9.6 15.2Q24 8.2 38.4 15.2" />
-    <circle cx="20" cy="19" r="2.4" />
-    <circle cx="28.5" cy="20.5" r="2" />
-    <circle cx="24" cy="28.5" r="2.2" />
+    <path d="M24 5V9" />
+    <path d="M22.5 9H25.5V11H22.5Z" />
+    <path d="M15 21C15 14.5 19 11 24 11C29 11 33 14.5 33 21" />
+    <path d="M13 21H35V24H13Z" />
+    <path d="M17.5 24V21M21 24V21M24.5 24V21M28 24V21M31 24V21" />
+    <path d="M6 28L24 24.5L42 28Z" />
+    <path d="M8 28H40" />
+    <path d="M11 30V38M17 30V38M23 30V38M29 30V38M35 30V38" />
+    <path d="M6 38H42M4 42H44" />
+  </svg>
+);
+
+const DebateIcon = () => (
+  <svg {...iconProps}>
+    <path d="M5 9H25V22H14L9 26.5V22H5Z" />
+    <path d="M23 25H43V38H39V42.5L34 38H23Z" />
+    <path d="M9.5 14H20.5M9.5 17.5H17" />
+    <path d="M27.5 30H38.5M27.5 33.5H35" />
   </svg>
 );
 
@@ -112,39 +125,47 @@ const quests: Quest[] = [
     ),
   },
   {
-    label: "Collector",
-    color: "#3d3f73",
-    ink: "#e9e6ff",
+    label: "Advocate",
+    color: "#556885",
+    ink: "#eef1ff",
     tilt: -1.5,
-    icon: <CoinIcon />,
+    icon: <CapitolIcon />,
     text: (
       <>
-        Been collecting souvenir pennies, shot glasses, stamps, Pokemon trading cards, comic
-        books, action figures, and Matchbox cars since I was a child.
+        Lobbied for education, energy, and mental health reform at Capitol Hill, partnered with six
+        congressional offices, and sponsored various bills.
       </>
     ),
   },
   {
-    label: "Small joys",
-    color: "#6a6aa6",
-    ink: "#f1f0ff",
+    label: "Collector",
+    color: "#3d3f73",
+    ink: "#e9e6ff",
     tilt: 3,
     postmark: true,
-    icon: <PizzaIcon />,
+    icon: <CoinIcon />,
     text: (
       <>
-        Made pizza from scratch with my mom, learned to play at least four 5SOS songs on the
-        piano, photographed the Milky Way.
+        Been collecting souvenir pennies, shot glasses, stamps, Pokemon trading cards, action
+        figures, and Matchbox cars since I was a child.
       </>
     ),
+  },
+  {
+    label: "Debate host",
+    color: "#6a6aa6",
+    ink: "#f1f0ff",
+    tilt: -2.5,
+    icon: <DebateIcon />,
+    text: <>Hosted debates on Marvel's Spiderverse, Santa&apos;s workshop, and Colombia's drug cartels.</>,
   },
   {
     label: "Black belt",
     color: "#2e3150",
     ink: "#e9e6ff",
-    tilt: -2,
+    tilt: 2,
     icon: <BeltIcon />,
-    text: <>Obtained a second-degree black belt in Taekwondo when I was 13.</>,
+    text: <>Obtained a second-degree black belt and assistant instructor certification in Taekwondo when I was 13.</>,
   },
 ];
 
