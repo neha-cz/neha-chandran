@@ -159,6 +159,134 @@ export default function Thoughts() {
           Disclaimer: I do not study math/physics, I simply enjoy thinking about
           these concepts. Do not take anything here rigorously.
         </p>
+        <Section title="On human nature">
+          <P>
+            A couple of weeks ago, my best friend and I sat in the Starbucks in Saieh Hall for two
+            hours and debated the age-old question: are humans inherently good or bad?
+          </P>
+          <P>My belief then consisted of a few scattered points.</P>
+          <Bullets>
+            <li>
+              Hobbes famously describes life in the state of nature as “nasty, brutish, and short”,
+              a condition of unbridled chaos characterized by total war between individuals. In this
+              state, every person has an unlimited natural right to do whatever necessary to
+              preserve their own life. Conflict then results from competition over resources and is
+              driven by individuals’ need to procure and demonstrate status over others. I see this
+              pattern of what happens when humans face no consequences countlessly throughout
+              history. Namely,
+              <SubBullets>
+                <li>
+                  <em>Laissez-faire capitalism:</em> Governments have minimal intervention, allowing private
+                  businesses and individuals to freely make economic choices and set the market
+                  based on self-interest and competition. As we saw in the Gilded Age, the result of
+                  this was extreme inequality. While “half” of the population (aka the top 1%) sat
+                  in their mansions smoking cigarettes made up of rolled hundred dollar bills, the
+                  other “half” of the population (aka millions of families) worked low-paying jobs
+                  and lived in cramped tenements with poor sanitation, poor ventilation, and fire
+                  hazards.
+                </li>
+                <li>
+                  <em>The Atlantic slave trade, the Holocaust, and colonialism:</em> I hate to group these
+                  periods because the sheer magnitude of each of these atrocities deserve their own
+                  section, but they all share a pattern of what happens when a group of people
+                  believe they are superior to another group. In each instance, members of this
+                  “superior” group internalized their superiority and were given absolute and
+                  unlimited power to express this, causing them to abuse, rape, exploit, and kill
+                  members of the “inferior” group. I believe this very much resembles the power
+                  dynamics that result from having no consequences.
+                </li>
+                <li>
+                  <em>Various psychological experiments:</em> Though its experimental design and
+                  methodologies have been challenged, the 1971 Stanford Prison Experiment draws the
+                  same conclusion: in an environment with little regulation, the mock guards
+                  internalized their superiority and demonstrated cruel, dehumanizing abuse to the
+                  mock prisoners, who internalized their oppression. Similarly, by the end of Marina
+                  Abramović’s six-hour endurance performance, <em>Rhythm 0</em>, people had torn up
+                  her clothes, sliced her skin, and pointed a loaded gun to her head. Once again,
+                  when accountability was removed, people became aggressive and dehumanizing.
+                </li>
+              </SubBullets>
+            </li>
+            <li>
+              In other words, in an environment with no laws, authority, or structure, I believe the
+              true ugliness of human nature becomes apparent. If you take a random sample of people
+              and place them in an environment like this, I believe that on average, Hobbes’ state
+              of nature would be recreated. At its core, human nature is greedy, deceptive,
+              dehumanizing, and power hungry.
+            </li>
+          </Bullets>
+          <P>
+            “Then how do you explain all the incredible things that humans have done for one
+            another, like the invention of vaccines? The idea of developing something that saves
+            hundreds of millions of lives and adds only a marginal benefit to oneself seems to go
+            against everything we were socialized into believing.”
+          </P>
+          <P>
+            It was then that I realized I had been thinking about the question incorrectly. In
+            fact, I had made the same fatal mistake Hobbes had made that Rousseau later called him
+            out for – I was making assumptions on human nature by judging how people are today, who
+            have been shaped by socialization, rather than how humans are inherently. Instead of
+            focusing on the individual, I was focusing on the downstream effects that systems of
+            power have had on individuals throughout history. True human nature has only been
+            apparent during the savage and barbaric eras, which Engels and Morgan argue was a time
+            when humans were peaceful, altruistic, and cooperative. The emergence of private
+            property and later structures like capitalism, patriarchy, and the bureaucracy have
+            completely rewired human nature and overwritten some of our core traits.
+          </P>
+          <P>
+            Of course, this was a gradual change that happened across generations at the dawn of
+            civilization, but there are instances in history where we can acutely see this
+            process. Returning to the discussion on the Holocaust, Arendt argues that most Nazi
+            soldiers and generals were not originally cruel, sadistic beings (some of them
+            weren’t even anti-semitic), but rather were molded by the bureaucratic structures of
+            the regime. Within only a couple of years, their ability for critical thought and
+            reflection was destroyed, their conscience silenced, and even their sense of morality
+            became inverted. Similarly, it is easy to isolate the effects of capitalism and
+            consumerism on the individual: we evolved from communal hunter-gatherers to money and
+            status obsessed individuals.
+          </P>
+          <P>
+            Thinking about how malleable our minds are and how susceptible we are to systems of
+            power, I am now inclined to agree with Rousseau’s view that perhaps humans are
+            naturally peaceful, but have over time become corrupted by society and private
+            property. While I still believe that people in an environment with no regulation or
+            authority will recreate Hobbes’ state of nature, I understand now that this is more so
+            a reflection on how people are today (as a consequence of socialization) rather than
+            inherent human nature. And thus, when people today perform kind, selfless actions, that
+            is a deviation from how they are conditioned to be and a reflection of their true
+            nature.
+          </P>
+          <Sub title="Questions I still have">
+            <Bullets>
+              <li>
+                Rousseau’s argument rests on the idea that social structures have corrupted human
+                nature. But these structures are not some hellish curse that has been bestowed upon
+                humanity – we ourselves have created them. If humans invented private property and
+                other systems of power at the dawn of civilization, and subsequently chose to
+                maintain and perpetuate them, can we really say that humans were originally good and
+                then became bad? Doesn’t the very creation of these structures suggest that
+                something within human nature made their emergence possible in the first place?
+                When did this transition occur, and who is responsible for it?
+              </li>
+              <li>
+                On an individual and psychological level, I am inclined to agree with Locke’s
+                conception of the mind as a blank slate, shaped by experience and environment. A
+                person who grows up in a loving family and lives comfortably will likely develop
+                very differently from someone raised in a more volatile environment. But how do we
+                distinguish the effects of these individual experiences from the broader effects of
+                the systems of power I’ve discussed throughout this piece? After all, individual
+                upbringing does not exist in a vacuum; it is itself shaped by the economic,
+                political, and social structures within which a person is raised. If both
+                individuals grew up in the same capitalist and bureaucratic society, would they
+                respond similarly to an environment in which authority and accountability were
+                removed? Or would their vastly different personal experiences produce fundamentally
+                different responses? Ultimately, what plays a greater role in shaping human
+                behavior: the immediate environment in which an individual is raised, or the broader
+                societal structures that shape that environment in the first place?
+              </li>
+            </Bullets>
+          </Sub>
+        </Section>
         <Section title="Aesthetics, consumerism, and postmodernism of AI branding">
           <P>
             The following notes are extrapolated from Daniel Harris&apos;s{" "}
