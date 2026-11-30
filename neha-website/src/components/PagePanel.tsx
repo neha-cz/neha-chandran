@@ -85,16 +85,17 @@ export default function PagePanel({
   const barVisible = overflows && !hideScrollbar;
 
   return (
-    <div className="mx-auto flex h-dvh w-full max-w-[60rem] flex-col px-5 pt-[max(1.5rem,calc(50dvh-18rem))] md:px-6 md:pt-[max(1.5rem,calc(50dvh-20rem))]">
+    <div className="mx-auto flex h-dvh w-full max-w-none flex-col md:max-w-[60rem] md:px-6 md:pt-[max(1.5rem,calc(50dvh-20rem))]">
       <div
         className={cn(
-          "relative flex min-h-0 flex-1 flex-col overflow-hidden",
-          "rounded-t-[1.35rem] rounded-b-none md:rounded-t-[1.65rem]",
-          "border-x border-t border-b-0 border-white/40 text-[#34304d]",
-          "bg-[linear-gradient(135deg,rgba(246,242,220,0.8),rgba(236,232,204,0.74)_55%,rgba(226,222,196,0.74))]",
-          "shadow-[0_-8px_32px_rgba(0,0,0,0.2),inset_0_1px_0_rgba(255,255,255,0.55)]",
-          "backdrop-blur-[40px]",
-          "px-6 pt-14 pb-5 md:px-12 md:pt-10 md:pb-6 lg:px-16"
+          "relative flex min-h-0 flex-1 flex-col overflow-hidden text-[#34304d]",
+          "rounded-none border-0 shadow-none",
+          "md:rounded-t-[1.65rem] md:border-x md:border-t md:border-white/40",
+          "bg-[linear-gradient(135deg,#f3efd8,#ebe7cc_55%,#e3dfc6)]",
+          "md:bg-[linear-gradient(135deg,rgba(246,242,220,0.8),rgba(236,232,204,0.74)_55%,rgba(226,222,196,0.74))]",
+          "md:shadow-[0_-8px_32px_rgba(0,0,0,0.2),inset_0_1px_0_rgba(255,255,255,0.55)]",
+          "md:backdrop-blur-[40px]",
+          "px-5 pt-[calc(env(safe-area-inset-top)+3.5rem)] pb-[calc(env(safe-area-inset-bottom)+1rem)] md:px-12 md:pt-10 md:pb-6 lg:px-16"
         )}
       >
         <div

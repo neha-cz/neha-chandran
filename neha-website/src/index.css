@@ -5,19 +5,28 @@
 @layer base {
   body {
     @apply text-[#d4d6ff] font-antiqua antialiased;
-    background-color: #363753;
-    background-image:
-      linear-gradient(
-        180deg,
-        rgba(24, 22, 40, 0.45) 0%,
-        rgba(18, 16, 34, 0.55) 100%
-      ),
-      url("/periwinkle_water_lily.jpg");
-    background-size: cover, cover;
-    background-position: center, center;
-    background-repeat: no-repeat, no-repeat;
-    background-attachment: scroll, scroll;
-    min-height: 100vh;
+    /* Mobile: cream fills the screen; Monet painting returns at md+ */
+    background-color: #ebe7cc;
+    background-image: none;
+    min-height: 100dvh;
+  }
+
+  @media (min-width: 768px) {
+    body {
+      background-color: #363753;
+      background-image:
+        linear-gradient(
+          180deg,
+          rgba(24, 22, 40, 0.45) 0%,
+          rgba(18, 16, 34, 0.55) 100%
+        ),
+        url("/periwinkle_water_lily.jpg");
+      background-size: cover, cover;
+      background-position: center, center;
+      background-repeat: no-repeat, no-repeat;
+      background-attachment: scroll, scroll;
+      min-height: 100vh;
+    }
   }
 
   html {
