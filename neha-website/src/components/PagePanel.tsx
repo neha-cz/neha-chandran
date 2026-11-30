@@ -110,13 +110,13 @@ export default function PagePanel({
               ref={scrollRef}
               className="panel-scroll absolute inset-0 overflow-y-scroll overscroll-contain [mask-image:linear-gradient(to_bottom,transparent,#000_1.25rem)]"
             >
-              <div className={cn("flex min-h-full flex-col", barVisible && "pr-4")}>
+              <div className={cn("flex min-h-full flex-col", barVisible && "md:pr-4")}>
                 {children}
               </div>
             </div>
             {barVisible && (
               <div
-                className="absolute right-0 top-0 z-10 h-full w-1.5 rounded-full bg-[#34304d]/10"
+                className="absolute right-0 top-0 z-10 hidden h-full w-1.5 rounded-full bg-[#34304d]/10 md:block"
                 aria-hidden
               >
                 <div
