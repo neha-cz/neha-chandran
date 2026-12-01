@@ -238,12 +238,12 @@ export default function Thoughts() {
             civilization, but there are instances in history where we can acutely see this
             process. Returning to the discussion on the Holocaust, Arendt argues that most Nazi
             soldiers and generals were not originally cruel, sadistic beings (some of them
-            weren’t even anti-semitic), but rather were molded by the bureaucratic structures of
+            weren’t even anti-semitic), but rather were banalized by the bureaucratic structures of
             the regime. Within only a couple of years, their ability for critical thought and
-            reflection was destroyed, their conscience silenced, and even their sense of morality
-            became inverted. Similarly, it is easy to isolate the effects of capitalism and
-            consumerism on the individual: we evolved from communal hunter-gatherers to money and
-            status obsessed individuals.
+            reflection had disappeared and their conscience became heavily tied to the ideologies
+            of the bureaucratic regime they were under. Similarly, it is easy to isolate the
+            effects of capitalism and consumerism on the individual: we evolved from communal
+            hunter-gatherers to money and status obsessed individuals.
           </P>
           <P>
             Thinking about how malleable our minds are and how susceptible we are to systems of
@@ -258,6 +258,17 @@ export default function Thoughts() {
           </P>
           <Sub title="Questions I still have">
             <Bullets>
+              <li>
+                I still am unsure about the initial question that opened this discussion: is human
+                nature good or bad? I don’t even have an answer if humans today are good or bad. I
+                concluded that humans in an environment with no society, authority, or consequence
+                for their actions will display traits of greed, deception, entitlement, banality,
+                and cruelty due to the nature in which they were socialized, which results from
+                systems of power. Does that alone imply humans today are bad? What if these same
+                individuals led perfectly normal, harmless, perhaps even compassionate lives
+                previously in a society with structure and governance? Which of these are the true
+                representation of the human condition today?
+              </li>
               <li>
                 Rousseau’s argument rests on the idea that social structures have corrupted human
                 nature. But these structures are not some hellish curse that has been bestowed upon
