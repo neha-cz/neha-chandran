@@ -43,24 +43,6 @@ const HelicopterIcon = () => (
   </svg>
 );
 
-const CoinIcon = () => (
-  <svg {...iconProps}>
-    <circle cx="24" cy="24" r="14" />
-    <circle cx="24" cy="24" r="10.5" strokeDasharray="1.4 2.2" />
-    <text
-      x="24"
-      y="28.5"
-      textAnchor="middle"
-      fontSize="12"
-      fill="currentColor"
-      stroke="none"
-      fontFamily="serif"
-    >
-      1¢
-    </text>
-  </svg>
-);
-
 const CapitolIcon = () => (
   <svg {...iconProps}>
     <path d="M24 5V9" />
@@ -72,15 +54,6 @@ const CapitolIcon = () => (
     <path d="M8 28H40" />
     <path d="M11 30V38M17 30V38M23 30V38M29 30V38M35 30V38" />
     <path d="M6 38H42M4 42H44" />
-  </svg>
-);
-
-const DebateIcon = () => (
-  <svg {...iconProps}>
-    <path d="M5 9H25V22H14L9 26.5V22H5Z" />
-    <path d="M23 25H43V38H39V42.5L34 38H23Z" />
-    <path d="M9.5 14H20.5M9.5 17.5H17" />
-    <path d="M27.5 30H38.5M27.5 33.5H35" />
   </svg>
 );
 
@@ -138,32 +111,11 @@ const quests: Quest[] = [
     ),
   },
   {
-    label: "Collector",
-    color: "#3d3f73",
-    ink: "#e9e6ff",
-    tilt: 3,
-    postmark: true,
-    icon: <CoinIcon />,
-    text: (
-      <>
-        Been collecting souvenir pennies, shot glasses, stamps, Pokemon trading cards, action
-        figures, and Matchbox cars since I was a child.
-      </>
-    ),
-  },
-  {
-    label: "Debate host",
-    color: "#6a6aa6",
-    ink: "#f1f0ff",
-    tilt: -2.5,
-    icon: <DebateIcon />,
-    text: <>Hosted debates on Marvel's Spiderverse, Santa&apos;s workshop, and Colombia's drug cartels.</>,
-  },
-  {
     label: "Black belt",
     color: "#2e3150",
     ink: "#e9e6ff",
     tilt: 2,
+    postmark: true,
     icon: <BeltIcon />,
     text: <>Obtained a second-degree black belt and assistant instructor certification in Taekwondo when I was 13.</>,
   },
