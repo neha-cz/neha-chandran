@@ -9,52 +9,55 @@ const essays: Essay[] = [
   {
     title: "Sincerely, a narcissist",
     opening:
-      "His palms sink into the sludge below him, lumps of it wedging into the crevice between his chipped fingernails and swollen fingertips.",
+      "His palms sink into the sludge below him, lumps of the stuff wedging into the crevices between his chipped nails and swollen fingertips.",
     body: (
       <>
         <P>
-          His palms sink into the sludge below him, lumps of it wedging into the crevice between
-          his chipped fingernails and swollen fingertips. A leech settles on his knuckles, its
-          needle-like proboscis piercing his palpably peeling skin, drinking his blood with such
-          fervor it almost seems like worship. He does not seem to acknowledge this. His gaze
-          remains fixed on the face in the river staring up at him, a face with chiseled features
-          glistening in the soft moonlight. His hand plunges toward the water, fingertips still
-          coated with mud and the impact suddenly sends the face rippling away.
+          His palms sink into the sludge below him, lumps of the stuff wedging into the crevices
+          between his chipped nails and swollen fingertips. A leech clings onto his knuckles, its
+          needle-like proboscis piercing his peeling skin, drinking his blood with worshipful
+          fervor. He does not seem to acknowledge this. His gaze remains fixed on the face in the
+          river staring up at him, its chiseled features glistening in the soft moonlight. His
+          grimy hand plunges toward the water and the impact suddenly sends the face rippling
+          away.
         </P>
         <P>
           My eyelashes are uneven. I have been doing my mascara for the past fifteen minutes and
-          I cannot seem to resolve the clumps on my left eyelashes. There is an ugly blemish
-          blooming by my jaw, and I frantically swipe concealer across it and aggressively pat my
-          face down with foundation. The relief is evanescent, though, because within thirty
-          seconds I notice that the powder of my foundation has made my skin look cakey, so I
-          smear blush across my cheeks to hide it and drown my face in setting spray. It takes me
-          approximately 45 minutes to get ready on a good day, an hour on average, and can easily
-          become two hours if I need to wash my hair.
+          I cannot seem to resolve the clumps on my left lashes. There is an ugly zit blooming by
+          my jaw, and I frantically swipe concealer across it and pat my face down with
+          foundation. The relief is evanescent, though, because within thirty seconds I notice
+          that the powder of my foundation has made my skin look cakey, so I smear blush across
+          my cheeks to hide it and drown my face in setting spray. It takes me approximately 45
+          minutes to get ready on a good day, an hour on average, and can easily become two hours
+          if I need to wash my hair.
         </P>
         <P>
-          I pity Narcissus. There is something very sad about being imprisoned by your own vanity,
-          a compulsion you cannot escape. I don&apos;t pity myself, though, if that&apos;s what
-          you thought I was alluding to.
+          I lean in towards the mirror, my face inches from the glass, and examine myself with a
+          rabid kind of fascination. I tilt my head, purse my lips, and suck in my stomach until
+          I can barely breathe. I imagine another pair of eyes watching me, carefully following
+          my every movement and consuming me with the intensity of their gaze. I watch myself
+          being watched, and a sickly warmth begins to spread over my body. I smile at the thought
+          of being desired, feeding on the pleasure of an invented audience.
         </P>
         <P>
-          Narcissus was, for the most part, unobservable by others. He enjoyed looking at himself
-          so much that it became an addiction, but it was entirely self-contained. My vanity is
-          far more intentional and far less self-contained because of how meta-voyeuristic it is.
-          Because even if I were entirely unobservable, I would imagine myself as other people who
-          watch me and enjoy what they see. It is a panopticon in which I am hyper-vigilant of
-          being observed by people I project myself onto, so I&apos;m constantly adjusting and
-          grooming in a way that is inexorable and exhausting and yet deeply therapeutic. I will
-          refuse to wipe off my makeup at the end of the day and change into ratty pajamas, even
-          in my own bedroom where no one can see me, because I am perpetually anticipating how my
-          existence might be perceived – by my own self. I am both the performer and the audience,
-          the subject and the object.
+          At night my makeup still clings onto my now greasy skin, dried mascara ossifying my
+          lashes, lipstick clotting in the peeling corners of my mouth, its skin torn from a
+          day&apos;s worth of compulsive picking. I cannot bring myself to wipe it off. Even alone
+          in my bedroom, I feel an inexplicable compulsion to preserve the face I have mutated for
+          an audience that only exists inside my mind. It&apos;s 2 AM when I finally get the
+          courage to wash my face, and I stare at the mirror feeling my diaphragm constricting
+          once again. There is no one there, but I continue to perform. I am both the spectacle
+          and the spectator, trapped in a panopticon and surveilled by my own self.
         </P>
         <P>
-          I don&apos;t want to stop and I don&apos;t even necessarily want to want to stop. It
-          has become so ingrained into myself that removing this part of me would feel like forever
-          changing who I am, even if it would be for the better. I cannot blame this on the
-          patriarchy, on the desire to capitalize on “pretty privilege”, on the tragedy of
-          equating my self worth with my appearance. My vanity is simply my own.
+          Narcissus was vain simply because he enjoyed looking at himself. I am vain because I
+          enjoy imagining how others might enjoy looking at me. His vanity feels more innocent and
+          self-contained in comparison – he was deeply in love with his own reflection, removed
+          from the eyes of anyone else. My vanity always seems to require an audience. I cannot
+          simply admire myself; I must imagine myself being admired and can only derive pleasure
+          from objectifying myself. I don&apos;t want to stop. I don&apos;t even <em>want to</em>{" "}
+          want to stop. It has become so deeply ingrained in me that I can no longer tell where
+          the performance ends and I begin.
         </P>
         <P>
           I am not like Narcissus. To be like Narcissus would be much simpler and much sadder.
